@@ -1,1 +1,1 @@
-ansible==9.13.0
+python-slugify==8.0.4
